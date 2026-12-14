@@ -1,0 +1,37 @@
+# 依赖与本地工具状态
+node_modules/
+.pnpm-store/
+.cache/
+.plugin-manager/
+.dsh/
+.DS_Store
+Thumbs.db
+
+# 凭据与个人配置（不得提交；example 占位文件也不放行真实值）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.tsbuildinfo
+auth.json
+credentials*.json
+pstack-models.json
+
+# 会话/工作区导出、原包下载与临时文件
+pstack/
+pstack-中文手册.md
+review-candidates/
+*.sqlite
+*.sqlite3
+*.db
+tmp/
+temp/
+
+# 截图：只允许经过人工复核的两张公开截图
+docs/screenshots/*
+!docs/screenshots/dsh-pstack-zh-dark.png
+!docs/screenshots/dsh-pstack-zh-light.png
