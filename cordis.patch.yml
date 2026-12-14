@@ -1,0 +1,4 @@
+# 安装为当前 DSH profile 的一个 Host 插件：注册 pstack 技能、中文技能入口和 /pstack-mode。
+- insert:
+    - id: pstack-zh
+      name: dsh-pstack-zh

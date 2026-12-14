@@ -1,0 +1,63 @@
+{
+  "name": "dsh-pstack-zh",
+  "version": "0.1.0",
+  "description": "PStack 中文工坊：pstack 的 DeepSeek Harness 中文技能版，提供中文技能名、左侧栏浏览页、中文 / 菜单、中文载入工具与会话主模式。",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "skills",
+    "agents",
+    "docs",
+    "locale",
+    "AGENTS.md",
+    "scripts",
+    "test",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "test": "node --test test/*.test.js",
+    "check:skills": "node scripts/check-skills.js",
+    "check:public": "node scripts/check-public-release.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "pstack",
+    "agent-skills",
+    "中文",
+    "工作流"
+  ]
+}

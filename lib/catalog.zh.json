@@ -1,0 +1,372 @@
+{
+  "version": 1,
+  "groups": ["入口与配置", "理解与进度", "设计与审查", "构建与清理", "验证与交付", "定制与复盘", "原则"],
+  "skills": [
+    {
+      "id": "poteto-mode",
+      "name": "主模式",
+      "group": "入口与配置",
+      "summary": "pstack 的中文主入口：复述目标、选择剧本、分派子代理并用真实产物验证结果。"
+    },
+    {
+      "id": "poteto-help",
+      "name": "使用向导",
+      "group": "入口与配置",
+      "summary": "不知道用哪个技能或剧本时，按问题给出最少的说明、来源和可直接发送的提示词。"
+    },
+    {
+      "id": "setup-pstack",
+      "name": "模型配置",
+      "group": "入口与配置",
+      "summary": "检测当前会话可用的模型路由与推理档位，配置各角色的模型选择。"
+    },
+    {
+      "id": "in-your-own-words",
+      "name": "复述确认",
+      "group": "入口与配置",
+      "summary": "在动手前用自己的话复述目标和问题，确认没有理解偏。"
+    },
+    {
+      "id": "sharpen",
+      "name": "深化提示词",
+      "group": "入口与配置",
+      "summary": "把提示词改深而不是改大，补上目标、原始材料、方法、外部证据和可判定的验收。"
+    },
+    {
+      "id": "reframe",
+      "name": "行家重述",
+      "group": "入口与配置",
+      "summary": "用专业而准确的领域词汇重新描述问题，帮助找到正确的做法。"
+    },
+    {
+      "id": "bro",
+      "name": "说人话",
+      "group": "入口与配置",
+      "summary": "把上一条技术回复改成更短、更直白的人话，保留关键结论。"
+    },
+    {
+      "id": "how",
+      "name": "原理解释",
+      "group": "理解与进度",
+      "summary": "只读解释一个子系统如何工作、关键类型、所有权、分层和易错处。"
+    },
+    {
+      "id": "why",
+      "name": "缘由追溯",
+      "group": "理解与进度",
+      "summary": "从提交、PR 讨论与后续变更追溯设计缘由，区分记录、作者原话和自己的推断。"
+    },
+    {
+      "id": "recall",
+      "name": "工作回顾",
+      "group": "理解与进度",
+      "summary": "从当前工作区的会话与项目记录重建最近的上下文简报。"
+    },
+    {
+      "id": "teach",
+      "name": "通俗教学",
+      "group": "理解与进度",
+      "summary": "结合原理解释与历史缘由，用循序渐进的讲解真正教会你这处改动。"
+    },
+    {
+      "id": "ketchup",
+      "name": "进展速报",
+      "group": "理解与进度",
+      "summary": "用大白话和小图汇报上次发言以来的变化，以及所有仍在等你决定的事项。"
+    },
+    {
+      "id": "ketchup-video",
+      "name": "视频速报",
+      "group": "理解与进度",
+      "summary": "把进展速报做成带字幕的短视频；待决定事项仍用文字列出。"
+    },
+    {
+      "id": "architect",
+      "name": "架构先行",
+      "group": "设计与审查",
+      "summary": "在写代码前定义类型、签名和模块边界，比较两种不同的结构并择优。"
+    },
+    {
+      "id": "arena",
+      "name": "多方案竞技",
+      "group": "设计与审查",
+      "summary": "让多个候选在独立目录并行完成同一任务，按评分表择优并取长补短。"
+    },
+    {
+      "id": "swarm",
+      "name": "并行分片",
+      "group": "设计与审查",
+      "summary": "把独立切片、覆盖矩阵或竞速交给多个并行工作者，汇总一份带证据的报告。"
+    },
+    {
+      "id": "interrogate",
+      "name": "对抗审查",
+      "group": "设计与审查",
+      "summary": "让多名对抗审查者尝试打破真实改动，只保留可复现且违背意图的发现。"
+    },
+    {
+      "id": "blast-radius",
+      "name": "影响范围",
+      "group": "设计与审查",
+      "summary": "评估一个小改动可能破坏的隐藏依赖，并给出最便宜的合并前检查。"
+    },
+    {
+      "id": "figure-it-out",
+      "name": "自主定流程",
+      "group": "设计与审查",
+      "summary": "没有现成剧本时，先设计可审计的阶段、验证门禁与回退路径，再执行。"
+    },
+    {
+      "id": "tdd",
+      "name": "测试驱动",
+      "group": "构建与清理",
+      "summary": "存在便宜本地测试路径时，先写会因正确原因失败的测试，再做最小修复。"
+    },
+    {
+      "id": "typescript-best-practices",
+      "name": "TypeScript最佳实践",
+      "group": "构建与清理",
+      "summary": "类型系统纪律的具体写法，覆盖判别联合、边界收窄、穷尽检查和真实路径测试。"
+    },
+    {
+      "id": "no-comments",
+      "name": "注释审查",
+      "group": "构建与清理",
+      "summary": "用严格的只读审查清除叙述性注释，并把真正的外部约束固化为代码或测试。"
+    },
+    {
+      "id": "unslop",
+      "name": "去AI腔",
+      "group": "构建与清理",
+      "summary": "清除文字中的套话、空话与 AI 腔，保留原意、语气和必要信息。"
+    },
+    {
+      "id": "technical-writing",
+      "name": "技术写作",
+      "group": "构建与清理",
+      "summary": "按 Diátaxis、开发者风格与明确性规则写文档、RFC、PR 描述和提交信息。"
+    },
+    {
+      "id": "benchmark-checklist",
+      "name": "性能数字核查",
+      "group": "构建与清理",
+      "summary": "报告任何性能数字前检查限制因素、调优、误差、重复性和端到端意义。"
+    },
+    {
+      "id": "deslop",
+      "name": "代码清理",
+      "group": "构建与清理",
+      "summary": "清理 diff 中多余的注释、防御式废话、死代码与无依据的兼容路径。"
+    },
+    {
+      "id": "show-me-your-work",
+      "name": "决策日志",
+      "group": "验证与交付",
+      "summary": "为长时或多阶段任务维护可审查的决策日志，并在交付前复核。"
+    },
+    {
+      "id": "create-verification-skill",
+      "name": "创建应用验证",
+      "group": "验证与交付",
+      "summary": "从仓库生成能启动、驱动真实应用并留下证据的项目验证技能。"
+    },
+    {
+      "id": "maintain-verification-skill",
+      "name": "维护应用验证",
+      "group": "验证与交付",
+      "summary": "在应用变化后维护验证技能的功能地图，只修验证侧并如实报告回归。"
+    },
+    {
+      "id": "create-formal-verification-skill",
+      "name": "创建形式验证",
+      "group": "验证与交付",
+      "summary": "为难以测试的关键性质选择模型检查或证明工具，并生成项目级形式验证技能。"
+    },
+    {
+      "id": "maintain-formal-verification-skill",
+      "name": "维护形式验证",
+      "group": "验证与交付",
+      "summary": "代码变化后更新形式化模型与证明，区分验证漂移、承诺变化和真实缺陷。"
+    },
+    {
+      "id": "statechart",
+      "name": "状态图",
+      "group": "验证与交付",
+      "summary": "用 TLA+ 模型检查或 Lean 4 证明提取生成状态图、依赖图与可核查报告；运行脚本前先读安全提示。"
+    },
+    {
+      "id": "automate-me",
+      "name": "生成个人模式",
+      "group": "定制与复盘",
+      "summary": "从近期真实工作记录里提炼可复用的偏好，生成个人模式技能。"
+    },
+    {
+      "id": "reflect",
+      "name": "复盘沉淀",
+      "group": "定制与复盘",
+      "summary": "从刚结束的任务中提取能改变未来行为的经验，经你批准后更新技能。"
+    },
+    {
+      "id": "correct",
+      "name": "纠错固化",
+      "group": "定制与复盘",
+      "summary": "把反复出现的纠错固化为更高层的防错结构，并证明检查能抓住旧错误。"
+    },
+    {
+      "id": "no-prose",
+      "name": "清理说明冗余",
+      "group": "定制与复盘",
+      "summary": "审计面向代理的说明文字，用代码或测试替代可执行规则，删除无效冗余。"
+    },
+    {
+      "id": "make-bot-ui",
+      "name": "机器人控制界面",
+      "group": "定制与复盘",
+      "summary": "为 webhook 机器人搭建最小控制界面与服务器端凭据流程；高风险安装段须经明确授权。"
+    },
+    {
+      "id": "principle-laziness-protocol",
+      "name": "懒惰协议",
+      "group": "原则",
+      "summary": "重构或想加抽象时，先找能删除或内联的部分，用最小改动解决问题。"
+    },
+    {
+      "id": "principle-foundational-thinking",
+      "name": "基础思维",
+      "group": "原则",
+      "summary": "写逻辑前先定核心类型、数据结构与访问模式，把基础工作提前。"
+    },
+    {
+      "id": "principle-redesign-from-first-principles",
+      "name": "第一性重设",
+      "group": "原则",
+      "summary": "把新需求当作从第一天就存在的假设，重新推演类型、文档与结构。"
+    },
+    {
+      "id": "principle-attack-the-premise",
+      "name": "质疑前提",
+      "group": "原则",
+      "summary": "多个共享同一前提的修复都失败时，先验证那句前提本身。"
+    },
+    {
+      "id": "principle-subtract-before-you-add",
+      "name": "先减后加",
+      "group": "原则",
+      "summary": "新增或重构前先删死代码与多余机制，在更简单的基础上构建。"
+    },
+    {
+      "id": "principle-minimize-reader-load",
+      "name": "减轻阅读负担",
+      "group": "原则",
+      "summary": "减少从问题到答案的层数和隐藏状态，折叠无意义包装，缩小可变范围。"
+    },
+    {
+      "id": "principle-outcome-oriented-execution",
+      "name": "面向终态执行",
+      "group": "原则",
+      "summary": "有计划的重写或迁移直奔目标架构，不保留一次性的兼容状态。"
+    },
+    {
+      "id": "principle-experience-first",
+      "name": "体验优先",
+      "group": "原则",
+      "summary": "产品与范围取舍时优先用户愉悦，少而精胜过多而糙。"
+    },
+    {
+      "id": "principle-exhaust-the-design-space",
+      "name": "穷尽设计空间",
+      "group": "原则",
+      "summary": "没有先例的交互或架构决定，先做两三个竞争原型再比较。"
+    },
+    {
+      "id": "principle-build-the-lever",
+      "name": "造杠杆",
+      "group": "原则",
+      "summary": "非平凡工作要先造可重跑的工具、脚本或检查，而不是只手工作业。"
+    },
+    {
+      "id": "principle-model-the-domain",
+      "name": "领域建模",
+      "group": "原则",
+      "summary": "用状态机、类型、注册表或归约器承载领域规则，替代散落的条件分支。"
+    },
+    {
+      "id": "principle-boundary-discipline",
+      "name": "边界纪律",
+      "group": "原则",
+      "summary": "只在系统边界校验和转换外部数据，内部信任类型，业务逻辑保持纯函数。"
+    },
+    {
+      "id": "principle-type-system-discipline",
+      "name": "类型纪律",
+      "group": "原则",
+      "summary": "让非法状态不可表示，给原始类型加品牌，从权威 schema 派生类型。"
+    },
+    {
+      "id": "principle-make-operations-idempotent",
+      "name": "操作幂等",
+      "group": "原则",
+      "summary": "面对崩溃、重启和重试的命令或循环，无论运行几次都应收敛到正确状态。"
+    },
+    {
+      "id": "principle-migrate-callers-then-delete-legacy-apis",
+      "name": "迁移后删旧接口",
+      "group": "原则",
+      "summary": "引入新的内部 API 时，同一波迁移全部调用者并删除旧接口。"
+    },
+    {
+      "id": "principle-separate-before-serializing-shared-state",
+      "name": "先分离再串行",
+      "group": "原则",
+      "summary": "并发执行者可能写同一份状态时，先给各自独立副本，再考虑锁或串行化。"
+    },
+    {
+      "id": "principle-prove-it-works",
+      "name": "证明它有效",
+      "group": "原则",
+      "summary": "宣布完成前直接运行功能、读回真实值、审查 diff；能编译不算成功。"
+    },
+    {
+      "id": "principle-fix-root-causes",
+      "name": "修复根因",
+      "group": "原则",
+      "summary": "把症状追到系统第一次做错事的位置，不在错误状态上继续加 guard。"
+    },
+    {
+      "id": "principle-sequence-verifiable-units",
+      "name": "可验证单元",
+      "group": "原则",
+      "summary": "把多步工作拆成小块，每块结束在一个可检查的状态，通过后再继续。"
+    },
+    {
+      "id": "principle-test-behavior-not-implementation",
+      "name": "测行为不测实现",
+      "group": "原则",
+      "summary": "测试只断言用户可观察的行为，内部实现改变时仍应通过。"
+    },
+    {
+      "id": "principle-explain-the-number",
+      "name": "解释数字",
+      "group": "原则",
+      "summary": "信任或报告一个数字前，先找出它的限制因素与测量误差来源。"
+    },
+    {
+      "id": "principle-guard-the-context-window",
+      "name": "守护上下文",
+      "group": "原则",
+      "summary": "把大输出、长文件和重复阅读交给子代理，只把摘要留在主线程。"
+    },
+    {
+      "id": "principle-never-block-on-the-human",
+      "name": "不阻塞于人类",
+      "group": "原则",
+      "summary": "可逆的决定先做并展示结果；只在不可逆操作、产品取舍或真正死路时停下。"
+    },
+    {
+      "id": "principle-encode-lessons-in-structure",
+      "name": "教训变结构",
+      "group": "原则",
+      "summary": "同一条指导出现第二次时，把它写成检查、类型或脚本，而不是更多说明。"
+    }
+  ]
+}
